@@ -9,10 +9,20 @@ body {
   color: #e0e0e0;
   font-family: system-ui, -apple-system, sans-serif;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   min-height: 100vh;
   user-select: none;
+}
+
+.title {
+  color: #7aa2f7;
+  font-weight: 800;
+  font-size: 2rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 16px;
+  text-align: center;
 }
 
 .wrapper {
