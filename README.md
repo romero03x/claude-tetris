@@ -166,6 +166,8 @@ Cuando una pieza recién generada ya colisiona al aparecer (`spawn`), se dispara
 
 ## Personalización
 
+El juego arranca en **modo oscuro** y el panel lateral incluye un switch (TEMA) para alternar entre oscuro y claro. Los colores de cada tema son variables CSS en `style.css` (`:root` y `[data-theme="light"]`). La elección no se guarda entre sesiones.
+
 Algunos parámetros fáciles de tunear en `game.js`:
 
 | Constante      | Significado                              | Por defecto           |
